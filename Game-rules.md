@@ -97,3 +97,5 @@ Sztuka
 Technologie
 Wędkarstwo
 Czarna skrzynka
+
+Struniawski wspominał też coś o kategorii: informatyka i Social media
